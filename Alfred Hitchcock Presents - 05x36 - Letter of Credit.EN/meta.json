@@ -1,0 +1,20 @@
+{
+  "title": "Alfred Hitchcock Presents - 05x36 - Letter of Credit.EN",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Alfred Hitchcock Presents - 05x36 - Letter of Credit.EN.mkv",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "Alfred Hitchcock Presents - 05x36 - Letter of Credit.EN.srt",
+      "cues": 399,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T18:40:18Z"
+}

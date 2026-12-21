@@ -1,0 +1,20 @@
+{
+  "title": "Alfred Hitchcock Presents - 05x37 - Escape to Sonoita.EN",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Alfred Hitchcock Presents - 05x37 - Escape to Sonoita.EN.mkv",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "Alfred Hitchcock Presents - 05x37 - Escape to Sonoita.EN.srt",
+      "cues": 321,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T18:42:23Z"
+}
